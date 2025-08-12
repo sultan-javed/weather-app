@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather</title>
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+<body class="min-h-screen flex flex-col items-center bg-gradient-to-br from-cyan-400 via-sky-400 to-blue-600 text-gray-100 p-4">
+
+  <!-- Header -->
+  <header class="backdrop-blur-xl bg-white/20 border border-white/30 shadow-lg rounded-2xl py-4 px-6 mb-6 w-full max-w-5xl flex flex-col sm:flex-row justify-between items-center gap-4">
+    <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-white drop-shadow-lg flex items-center gap-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/cloud.png" alt="Weather Logo" class="w-8 h-8" />
+      Weather App
+    </h1>
+    <div class="flex w-full sm:w-auto gap-2">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Search City"
+        class="flex-1 px-4 py-2 rounded-xl bg-white/30 border border-white/50 placeholder-white text-white focus:border-white focus:outline-none focus:ring-2 focus:ring-white transition-all"
+      />
+      <button
+        id="btncity"
+        class="px-5 py-2 bg-white/30 text-white rounded-xl hover:bg-white/40 transition-all font-medium shadow-sm"
+      >
+        Search
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="w-full max-w-6xl space-y-6">
+
+    <!-- City Name & Weather Type -->
+    <div class="flex flex-col sm:flex-row items-center gap-2 justify-center text-white drop-shadow">
+      <h2 id="city-name" class="text-3xl sm:text-4xl font-semibold">---</h2>
+      <span id="weather-type" class="text-lg sm:text-xl">---------</span>
+    </div>
+
+    <!-- Weather Cards -->
+    <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+      
+      <!-- Temperature -->
+      <div class="backdrop-blur-xl bg-white/20 border border-white/30 rounded-2xl shadow-lg p-6 flex flex-col items-center hover:scale-110 hover:shadow-2xl transition-all text-white">
+        <span class="text-4xl sm:text-5xl">🌡</span>
+        <p class="mt-2 opacity-90">Temperature</p>
+        <h1 class="text-4xl sm:text-5xl font-semibold mt-1"><span id="temp">--</span></h1>
+      </div>
+
+      <!-- Min Temp -->
+      <div class="backdrop-blur-xl bg-white/20 border border-white/30 rounded-2xl shadow-lg p-6 flex flex-col items-center hover:scale-110 hover:shadow-2xl transition-all text-white">
+        <span class="text-4xl sm:text-5xl">📉</span>
+        <p class="mt-2 opacity-90">Min Temp</p>
+        <h1 class="text-4xl sm:text-5xl font-semibold mt-1"><span id="min-temp">--</span></h1>
+      </div>
+
+      <!-- Max Temp -->
+      <div class="backdrop-blur-xl bg-white/20 border border-white/30 rounded-2xl shadow-lg p-6 flex flex-col items-center hover:scale-110 hover:shadow-2xl transition-all text-white">
+        <span class="text-4xl sm:text-5xl">📈</span>
+        <p class="mt-2 opacity-90">Max Temp</p>
+        <h1 class="text-4xl sm:text-5xl font-semibold mt-1"><span id="max-temp">--</span></h1>
+      </div>
+
+      <!-- Wind Speed -->
+      <div class="backdrop-blur-xl bg-white/20 border border-white/30 rounded-2xl shadow-lg p-6 flex flex-col items-center hover:scale-110 hover:shadow-2xl transition-all text-white">
+        <span class="text-4xl sm:text-5xl">💨</span>
+        <p class="mt-2 opacity-90">Wind Speed</p>
+        <h1 class="text-4xl sm:text-5xl font-semibold mt-1"><span id="wind-speed">--</span></h1>
+      </div>
+
+      <!-- Weather Icon -->
+      <div class="backdrop-blur-xl bg-white/20 border border-white/30 rounded-2xl shadow-lg p-6 flex flex-col items-center hover:scale-110 hover:shadow-2xl transition-all text-white">
+        <img id="weather-icon" class="w-20 h-20 sm:w-24 sm:h-24" alt="Weather Icon" />
+        <p class="mt-3 opacity-90">Condition</p>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+<script src="./src/app.js"></script>
+</html>
